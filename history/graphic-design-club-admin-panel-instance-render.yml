@@ -1,7 +1,7 @@
 url: $GDADMIN_RAW
-status: down
-code: 503
-responseTime: 349
-lastUpdated: 2026-12-18T19:30:26.164Z
+status: up
+code: 200
+responseTime: 53299
+lastUpdated: 2026-12-18T23:00:13.997Z
 startTime: 2026-04-17T17:39:12.804Z
 generator: Upptime <https://github.com/upptime/upptime>
